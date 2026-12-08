@@ -17,6 +17,12 @@ By taking part you agree to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
 4. Add or update tests where it makes sense.
 5. Open a pull request, fill in the template, and link the issue (`Closes #123`).
 
+
+### Page titles
+
+New pages should export a `metadata` object with a descriptive `title`.
+The root layout automatically adds the site name to page titles.
+
 If you get stuck, comment on the issue. Asking questions is welcome.
 
 If you can no longer work on an issue, comment to say so, and it will be unassigned so someone else can pick it up.

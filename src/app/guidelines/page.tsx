@@ -1,3 +1,8 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "What can be listed",
+};
 export default function Guidelines() {
   return (
     <div>
