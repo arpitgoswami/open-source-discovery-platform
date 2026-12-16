@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 export default function Guidelines() {
   return (
-    <div>
+    <div className="page">
       <h1>What can be listed</h1>
       <p>
         Anyone can submit an open source project. These rules keep the site

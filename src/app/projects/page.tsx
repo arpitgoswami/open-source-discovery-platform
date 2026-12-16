@@ -11,8 +11,8 @@ export default function Projects() {
   const projects = getProjects();
 
   return (
-    <div className="mx-auto max-w-5xl px-6 py-12 text-center">
-      <h1 className="text-3xl font-bold">Open Source Projects</h1>
+    <div className="page text-center">
+      <h1>Open Source Projects</h1>
       <p className="mx-auto mt-3 max-w-2xl text-black/75">
         Browse and discover open source projects that match your interests and skills.
       </p>

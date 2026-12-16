@@ -31,7 +31,23 @@ body {
   color: white;
 }
 
+@layer base {
+  h1 {
+    @apply mb-4 text-3xl font-bold;
+    text-wrap: balance;
+  }
+
+  h2 {
+    @apply mt-8 mb-3 text-xl font-bold;
+    text-wrap: balance;
+  }
+}
+
 @layer components {
+  .page {
+    @apply mx-auto w-full max-w-5xl px-6 py-12;
+  }
+
   .link {
     @apply rounded text-blue-700 underline underline-offset-2 hover:text-blue-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600;
   }

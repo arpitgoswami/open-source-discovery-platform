@@ -2,8 +2,8 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="mx-auto max-w-5xl px-6">
-      <h1 className="mt-8 mb-4 text-center text-2xl font-bold">
+    <div className="page">
+      <h1 className="text-center">
         Find small open source projects that need contributors
       </h1>
       <p className="mb-8 text-center">
@@ -19,7 +19,7 @@ export default function Home() {
         </Link>
       </div>
       <div className="mx-auto max-w-sm">
-        <h2 className="mb-4 text-center text-xl font-bold">How it works</h2>
+        <h2 className="text-center">How it works</h2>
         <ol className="mb-4 list-inside list-decimal space-y-2 text-left">
           <li>Submit your project with a short description.</li>
           <li>A maintainer reviews the submission.</li>
