@@ -25,3 +25,26 @@ body {
   background-color: #333;
   color: white;
 }
+
+/* Consistent heading styles */
+.heading-1 {
+  @apply text-3xl font-bold mb-6 text-center;
+}
+
+.heading-2 {
+  @apply text-2xl font-bold mb-4 text-center;
+}
+
+.heading-3 {
+  @apply text-xl font-bold mb-3;
+}
+
+/* Consistent page container width */
+.page-container {
+  @apply mx-auto max-w-5xl px-6;
+}
+
+/* Consistent section spacing */
+.section {
+  @apply my-8;
+}
